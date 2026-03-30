@@ -60,7 +60,7 @@ def check_api_key() -> bool:
     key = GEMINI_API_KEY.strip()
     if not key:
         # Try environment variable
-        env_key = os.environ.get("GEMINI_API_KEY", "AIzaSyAuLEdUL8sn594UhLMDrbmv2gUaQ6cXWZc").strip()
+        env_key = os.environ.get("GEMINI_API_KEY", "your key is here").strip()
         if env_key:
             globals()["GEMINI_API_KEY"] = env_key
             return True
