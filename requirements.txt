@@ -1,0 +1,18 @@
+# MAHI KHAN v2 — Requirements
+# Run:  pip install -r requirements.txt
+
+# Audio recording (microphone input)
+sounddevice>=0.4.6
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Text-to-Speech (100% local, no internet)
+pyttsx3>=2.90
+
+# Optional: Screenshot support
+# pyautogui>=0.9.54
+
+# ── NO VOSK NEEDED ──────────────────────────────────────────────────────────
+# Speech recognition is handled by the FREE Gemini API.
+# Get your free key at: https://aistudio.google.com/app/apikey
+# No credit card required.
